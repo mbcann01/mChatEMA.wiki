@@ -1,1 +1,5 @@
-Welcome to the mChatEMA wiki!
+# Welcome to the mChat EMA wiki
+
+mChat is...
+
+EMA is...
