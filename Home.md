@@ -1,4 +1,4 @@
-# Welcome to the mChat EMA wiki
+**Welcome to the mChat EMA wiki**
 
 mChat is...
 
